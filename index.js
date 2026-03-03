@@ -1,150 +1,150 @@
 // Part 1
 // 1
-// console.log(Number('123') + 7);
+console.log(Number('123') + 7);
 
 // // 2
-// falsely = 1;
-// if(!falsely){
-//     console.log('Invalid');
-// };
+falsely = 1;
+if(!falsely){
+    console.log('Invalid');
+};
 
 // // 3
-// for(let i = 1; i <= 10; i++){
-//     if (i % 2 == 0){
-//         continue
-//     };
-//     console.log(i);
-// };
+for(let i = 1; i <= 10; i++){
+    if (i % 2 == 0){
+        continue
+    };
+    console.log(i);
+};
 
 // // 4
-// let arrayOfRandomNumbers = [1, 2, 3, 4, 5];
-// let arrayOfEvenNumbers = arrayOfRandomNumbers.filter((number)=>{
-//     if (number % 2 == 0){
-//         return number
-//     }
-// });
-// console.log(arrayOfEvenNumbers);
+let arrayOfRandomNumbers = [1, 2, 3, 4, 5];
+let arrayOfEvenNumbers = arrayOfRandomNumbers.filter((number)=>{
+    if (number % 2 == 0){
+        return number
+    }
+});
+console.log(arrayOfEvenNumbers);
 
 // // 5
-// let array1 = [1, 2, 3];
-// let array2 = [4, 5, 6];
-// let mergedArray = [...array1, ...array2];
-// console.log(mergedArray);
+let array1 = [1, 2, 3];
+let array2 = [4, 5, 6];
+let mergedArray = [...array1, ...array2];
+console.log(mergedArray);
 
 // // 6
-// let dayOfTheWeek = 2;
-// switch(dayOfTheWeek){
-//     case 1:{
-//         console.log("Sunday");
-//         break;
-//     }
-//     case 2:{
-//         console.log("Monday");
-//         break;
-//     }
-//     case 3:{
-//         console.log("Tuesday");
-//         break;
-//     }
-//     case 4:{
-//         console.log("Wednesday");
-//         break;
-//     }
-//     case 5:{
-//         console.log("Thursday");
-//         break;
-//     }
-//     case 6:{
-//         console.log("Friday");
-//         break;
-//     }
-//     case 7:{
-//         console.log("Saturday");
-//         break;
-//     }
-// };
+let dayOfTheWeek = 2;
+switch(dayOfTheWeek){
+    case 1:{
+        console.log("Sunday");
+        break;
+    }
+    case 2:{
+        console.log("Monday");
+        break;
+    }
+    case 3:{
+        console.log("Tuesday");
+        break;
+    }
+    case 4:{
+        console.log("Wednesday");
+        break;
+    }
+    case 5:{
+        console.log("Thursday");
+        break;
+    }
+    case 6:{
+        console.log("Friday");
+        break;
+    }
+    case 7:{
+        console.log("Saturday");
+        break;
+    }
+};
 
 // // 7
-// let arrayOFStrings = ['a', 'ab', 'abc'];
-// let arrayOfStringsLength = arrayOFStrings.map((element, index, array)=>{
-//     return array[index].length;
-// });
-// console.log(arrayOfStringsLength);
+let arrayOFStrings = ['a', 'ab', 'abc'];
+let arrayOfStringsLength = arrayOFStrings.map((element, index, array)=>{
+    return array[index].length;
+});
+console.log(arrayOfStringsLength);
 
 // // 8
-// function divisibleByThreeOrFive(number){
-//     if ( number % 3 ==0 && number % 5 == 0){
-//         return "Divisible By Both";
-//     }else if(number % 5 == 0){
-//         return "Divisible By Five";
-//     }else if (number % 3 == 0){
-//         return "Divisible By Three";
-//     }else{
-//         return "The Number Isn't Divisible By Three Or Five";
-//     };
-// };
-// console.log(divisibleByThreeOrFive(20));
+function divisibleByThreeOrFive(number){
+    if ( number % 3 ==0 && number % 5 == 0){
+        return "Divisible By Both";
+    }else if(number % 5 == 0){
+        return "Divisible By Five";
+    }else if (number % 3 == 0){
+        return "Divisible By Three";
+    }else{
+        return "The Number Isn't Divisible By Three Or Five";
+    };
+};
+console.log(divisibleByThreeOrFive(20));
 
 // // 9
-// let square = (number)=>{
-//     return number * number;
-// };
-// console.log(square(3));
+let square = (number)=>{
+    return number * number;
+};
+console.log(square(3));
 
 // // 10
-// function stringFromObject(object){
-//     objvalues = Object.values(object)
-//     return `${objvalues[0]} is ${objvalues[1]} years old`
-// }
-// let objTest = {name:'Ahmed', age:26};
-// console.log(stringFromObject(objTest));
+function stringFromObject(object){
+    objvalues = Object.values(object)
+    return `${objvalues[0]} is ${objvalues[1]} years old`
+}
+let objTest = {name:'Ahmed', age:26};
+console.log(stringFromObject(objTest));
 
 // // 11
-// function numbersSum(...numbers){
-//     return numbers.reduce((total, num)=> total + num, 0)
-// };
-// console.log(numbersSum(1, 2, 3, 4));
+function numbersSum(...numbers){
+    return numbers.reduce((total, num)=> total + num, 0)
+};
+console.log(numbersSum(1, 2, 3, 4));
 
 // // 12
-// function delayScuccess(){
-//     return new Promise((resolve) =>{
-//         setTimeout(() => {
-//             resolve('Success');
-//         }, 3000);
-//     });
-// }
-// delayScuccess().then((message) => {
-//     console.log(message);
-// });
+function delayScuccess(){
+    return new Promise((resolve) =>{
+        setTimeout(() => {
+            resolve('Success');
+        }, 3000);
+    });
+}
+delayScuccess().then((message) => {
+    console.log(message);
+});
 
 // 13
-// function largestNumber(array){
-//     let largestNum = array[0];
+function largestNumber(array){
+    let largestNum = array[0];
     
-//     for(let i = 1; i < array.length; i++){
-//         if(array[i] > largestNum){
-//             largestNum = array[i];
-//         }
-//     }    
-//     return largestNum;
-// };
-// let numbers = [1, 2, 4, 6, 10];
-// console.log(largestNumber(numbers));
+    for(let i = 1; i < array.length; i++){
+        if(array[i] > largestNum){
+            largestNum = array[i];
+        }
+    }    
+    return largestNum;
+};
+let numbers = [1, 2, 4, 6, 10];
+console.log(largestNumber(numbers));
 
 // 14
-// function objectKey(object) {
-//     return Object.keys(object);
-// };
-// let obj = {name: 'Ahmed', age: 24};
-// console.log(objectKey(obj));
+function objectKey(object) {
+    return Object.keys(object);
+};
+let obj = {name: 'Ahmed', age: 24};
+console.log(objectKey(obj));
 
 
 // // 15
-// function textToArray(text) {
-//     return text.split(' ');
-// };
-// let txt = "The quick fox";
-// console.log(textToArray(txt));
+function textToArray(text) {
+    return text.split(' ');
+};
+let txt = "The quick fox";
+console.log(textToArray(txt));
 
 // Part B
 // 1
